@@ -213,27 +213,27 @@ envelopeButtons.forEach((button) => {
 
 const memories = [
   {
-    image: "images/photo1.jpg",
+    image: "images/photo1.JPG",
     caption: "We went to the beach... and I completely failed the first kiss 😂"
   },
   {
-    image: "images/photo2.jpg",
+    image: "images/photo2.JPG",
     caption: "A funny picture that has absolutely no rhyme or reason to exist."
   },
   {
-    image: "images/photo3.jpg",
+    image: "images/photo3.JPG",
     caption: "Actually pretty solid... I'd give this one a 9/10."
   },
   {
-    image: "images/photo4.jpg",
+    image: "images/photo4.JPG",
     caption: "I'm pretty sure you were winking at me... and if you say you weren't, I'm not buying it."
   },
   {
-    image: "images/photo5.jpg",
+    image: "images/photo5.JPG",
     caption: "BHAD BIHHHHH 😂"
   },
   {
-    image: "images/photo6.jpg",
+    image: "images/photo6.JPG",
     caption: "BALLOOOOOOOOOONSAHHHH 🎈😂"
   },
   {
