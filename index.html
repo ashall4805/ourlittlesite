@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Access</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section id="securityScreen" class="screen active">
+    <div class="card">
+      <h1>Private Access</h1>
+      <p class="subtitle">Security question required.</p>
+      <h2>Is this Alex’s girlfriend?</h2>
+
+      <div class="button-row">
+        <button id="yesButton">Yes</button>
+        <button id="noButton" class="secondary">No</button>
+      </div>
+
+      <p id="deniedMessage" class="denied hidden">Access denied. Try again.</p>
+    </div>
+  </section>
+
+  <section id="verificationScreen" class="screen">
+    <div class="card">
+      <h1>Verifying...</h1>
+      <div class="loader"></div>
+      <p id="verifyText">Checking cuteness clearance...</p>
+    </div>
+  </section>
+
+  <section id="welcomeScreen" class="screen">
+    <div class="card">
+      <h1>Welcome, pretty girl.</h1>
+      <p>
+        You have officially entered your private little corner of the internet.
+      </p>
+      <button id="enterButton">Enter</button>
+    </div>
+  </section>
+
+  <section id="homeScreen" class="screen">
+    <header>
+      <h1>Until I See You Again</h1>
+      <p>A tiny digital scrapbook made just for you.</p>
+    </header>
+
+    <main class="grid">
+      <div class="home-card" id="lettersCard">💌 Letters</div>
+      <div class="home-card" id="memoriesCard">📸 Memories</div>
+      <div class="home-card" id="gamesCard">🎮 Mini Games</div>
+      <div class="home-card" id="musicCard">🎵 Music</div>
+      <div class="home-card" id="openWhenCard">🌙 Open When...</div>
+      <div class="home-card" id="futureDatesCard">🗓️ Future Dates</div>
+      <div class="home-card secret" id="hiddenThingsCard">✨ Hidden Things</div>
+    </main>
+  </section>
+
+<section id="lettersScreen" class="screen">
+  <div class="card">
+    <h1>Letters</h1>
+    <p class="subtitle">Tap an envelope whenever you need one.</p>
+
+    <div class="envelope-list">
+      <button class="envelope-button" data-letter="0">💌 Open Letter #1</button>
+      <button class="envelope-button" data-letter="1">💌 Open Letter #2</button>
+      <button class="envelope-button" data-letter="2">💌 Open Letter #3</button>
+      <button class="envelope-button" data-letter="3">💌 Open Letter #4</button>
+      <button class="envelope-button" data-letter="4">💌 Open Letter #5</button>
+    </div>
+
+    <div id="letterDisplay" class="letter-box hidden"></div>
+
+    <button class="backButton">Back Home</button>
+  </div>
+</section>
+
+<section id="memoriesScreen" class="screen">
+  <div class="card">
+    <h1>Memories</h1>
+    <p class="subtitle">A tiny flipbook of us so far.</p>
+
+    <div class="flipbook">
+      <img id="memoryPhoto" src="images/photo1.jpg" alt="Memory photo" />
+      <p id="memoryCaption">Memory #1</p>
+    </div>
+
+    <div class="button-row">
+      <button id="prevMemoryButton" class="secondary">Back</button>
+      <button id="nextMemoryButton">Next</button>
+    </div>
+
+    <button class="backButton">Back Home</button>
+  </div>
+</section>
+
+<section id="gamesScreen" class="screen">
+  <div class="card">
+    <h1>Mini Game</h1>
+    <p class="subtitle">Match the cards to win.</p>
+
+    <div id="gameBoard" class="game-board"></div>
+
+    <p id="gameMessage" class="game-message"></p>
+
+    <button id="resetGameButton">Restart Game</button>
+    <button class="backButton">Back Home</button>
+  </div>
+</section>
+
+<section id="musicScreen" class="screen">
+  <div class="card">
+    <h1>Music</h1>
+    <p class="subtitle">Songs that made me think of you.</p>
+
+    <div class="music-list">
+      <a class="music-link" href="https://www.youtube.com/watch?v=YNzuiRuQNYY&start_radio=1" target="_blank">
+        🎵 Song #1
+      </a>
+
+      <a class="music-link" href="https://www.youtube.com/watch?v=HzZ_urpj4As&list=RDHzZ_urpj4As&start_radio=1" target="_blank">
+        🎵 Song #2
+      </a>
+
+      <a class="music-link" href="https://www.youtube.com/watch?v=h_D3VFfhvs4&list=RDh_D3VFfhvs4&start_radio=1" target="_blank">
+        🎵 Song #3
+      </a>
+    </div>
+
+    <p class="small-note">I’ll probably keep adding to this.</p>
+
+    <button class="backButton">Back Home</button>
+  </div>
+</section>
+
+<section id="openWhenScreen" class="screen">
+  <div class="card">
+    <h1>Open When...</h1>
+    <p class="subtitle">Pick whatever you need right now.</p>
+
+    <div class="open-when-list">
+      <button class="open-when-button" data-message="0">💭 You miss me</button>
+      <button class="open-when-button" data-message="1">😵‍💫 You feel stressed</button>
+      <button class="open-when-button" data-message="2">🔥 You need confidence</button>
+      <button class="open-when-button" data-message="3">🌧️ You feel sad</button>
+      <button class="open-when-button" data-message="4">🌙 You can’t sleep</button>
+      <button class="open-when-button" data-message="5">😂 You need to laugh</button>
+    </div>
+
+    <div id="openWhenDisplay" class="letter-box hidden"></div>
+
+    <button class="backButton">Back Home</button>
+  </div>
+</section>
+
+<section id="futureDatesScreen" class="screen">
+  <div class="card">
+    <h1>Future Dates</h1>
+    <p class="subtitle">Pick the ones you actually want to do.</p>
+
+    <p class="small-note">
+      Warning: anything you pick becomes legally binding in the court of Alex, 
+      which means I actually have to take you.
+    </p>
+
+    <div id="dateCalendar" class="date-calendar"></div>
+
+    <button id="copyDatesButton">Copy My Picks</button>
+    <p id="copyDatesMessage" class="small-note"></p>
+
+    <button class="backButton">Back Home</button>
+  </div>
+</section>
+
+<section id="hiddenThingsScreen" class="screen">
+  <div class="card classified-card">
+    <h1>Classified Files</h1>
+    <p class="subtitle">Things I haven’t told you yet.</p>
+
+    <div id="passwordArea">
+      <p class="small-note">Enter secret access code:</p>
+
+      <input 
+        id="secretPasswordInput" 
+        class="secret-input" 
+        type="password" 
+        placeholder="Access code"
+      />
+
+      <button id="unlockSecretButton">Unlock</button>
+
+      <p id="secretErrorMessage" class="denied hidden">
+        Incorrect code. Suspicious behavior detected.
+      </p>
+    </div>
+
+    <div id="classifiedFiles" class="classified-files hidden">
+      <h2>Access Granted</h2>
+
+      <div class="classified-item">
+        <h3>File #1</h3>
+        <p>You are unfortunately very cute.</p>
+      </div>
+
+      <div class="classified-item">
+        <h3>File #2</h3>
+        <p>I like you more than I originally planned to.</p>
+      </div>
+
+      <div class="classified-item">
+        <h3>File #3</h3>
+        <p>This website started as a small idea and got out of hand immediately.</p>
+      </div>
+
+      <div class="classified-item">
+        <h3>Final Finding</h3>
+        <p>Alex is, in fact, down bad.</p>
+      </div>
+    </div>
+
+    <button class="backButton">Back Home</button>
+  </div>
+</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
